@@ -1,0 +1,2 @@
+# amart
+Be smart 
